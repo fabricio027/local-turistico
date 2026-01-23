@@ -6,6 +6,7 @@
 
 :root {
   font-family: "Open Sans", sans-serif;
+  background-color: #f5f4f0;
 }
 
 body {
@@ -15,7 +16,7 @@ body {
 }
 
 .headline {
-  color: #E1624F;
+  color: #e1624f;
   font-weight: bold;
   text-transform: uppercase;
 }
@@ -40,6 +41,8 @@ img {
 
 main {
   margin-bottom: 64px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #d9d9d9;
 }
 
 h2 {
@@ -51,7 +54,6 @@ ol {
   margin-top: 64px;
   counter-reset: item;
   list-style: none;
-  padding-left: 0;
 }
 
 ol > li {
@@ -59,16 +61,63 @@ ol > li {
 }
 
 ol > li h3 {
-  display: flex;
-  align-items: center;
-  gap: 8px;
+  padding: 0 10px;
+  /* display: flex;
+  align-items: start;
+  gap: 8px; */
 }
 
 ol > li h3::before {
-  content: counter(item) ".";
+  content: counter(item) ". ";
   flex-shrink: 0;
 }
 
 h3 {
   font-size: 28px;
+}
+
+li p:last-of-type {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+ul {
+  list-style: disc;
+  list-style-position: inside;
+  padding-left: 10px;
+  font-weight: bold;
+}
+
+.historia {
+  color: #0c51a7;
+}
+.casais {
+  color: #591b98;
+}
+
+.familias {
+  color: #e5245e;
+}
+
+.orcamento {
+  color: #e95e10;
+}
+
+ul li:last-of-type {
+  margin-bottom: 40px;
+}
+
+ul li::marker {
+  color: #333333;
+}
+
+section:last-of-type {
+  border-top: 1px solid #d9d9d9;
+  padding-top: 40px;
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+footer {
+  text-align: center;
 }
